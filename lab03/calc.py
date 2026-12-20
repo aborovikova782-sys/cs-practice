@@ -7,11 +7,13 @@ def calculate(a, b, op):
         return a * b
     if op == "/":
         if b == 0:
-            return "Ошибка: деление на ноль"
+            return "РћС€РёР±РєР°: РґРµР»РµРЅРёРµ РЅР° РЅРѕР»СЊ"
         return a / b
+    return None
 
-a = float(input("ЏҐаў®Ґ зЁб«®: "))
-b = float(input("‚в®а®Ґ зЁб«®: "))
-op = input("ЋЇҐа жЁп (+, -, *^): ").strip()
+
+a = float(input("РџРµСЂРІРѕРµ С‡РёСЃР»Рѕ: "))
+b = float(input("Р’С‚РѕСЂРѕРµ С‡РёСЃР»Рѕ: "))
+op = input("РћРїРµСЂР°С†РёСЏ (+, -, *, /): ").strip()
 result = calculate(a, b, op)
-print("ђҐ§г«мв в:", result)
+print("Р РµР·СѓР»СЊС‚Р°С‚:", result)
