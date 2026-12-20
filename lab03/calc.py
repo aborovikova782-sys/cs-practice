@@ -9,11 +9,9 @@ def calculate(a, b, op):
         if b == 0:
             return "ќшибка: деление на ноль"
         return a / b
-    return None
 
-
-a = float(input("ѕервое число: "))
-b = float(input("¬торое число: "))
-op = input("ќпераци€ (+, -, *, /): ").strip()
+a = float(input("П•аҐЃ• з®бЂЃ: "))
+b = float(input("ВвЃаЃ• з®бЂЃ: "))
+op = input("Оѓ•а†ж®п (+, -, *^): ").strip()
 result = calculate(a, b, op)
-print("–езультат:", result)
+print("Р•ІгЂмв†в:", result)
