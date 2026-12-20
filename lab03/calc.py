@@ -6,6 +6,8 @@ def calculate(a, b, op):
     if op == "*":
         return a * b
     if op == "/":
+        if b == 0:
+            return "Ошибка: деление на ноль"
         return a / b
     return None
 
