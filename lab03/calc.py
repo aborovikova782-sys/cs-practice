@@ -5,10 +5,13 @@ def calculate(a, b, op):
         return a - b
     if op == "*":
         return a * b
+    if op == "/":
+        return a / b
     return None
 
-a = float(input("П•аҐЃ• з®бЂЃ: "))
-b = float(input("ВвЃаЃ• з®бЂЃ: "))
-op = input("Оѓ•а†ж®п (+, -, *^): ").strip()
+
+a = float(input("ѕервое число: "))
+b = float(input("¬торое число: "))
+op = input("ќпераци€ (+, -, *, /): ").strip()
 result = calculate(a, b, op)
-print("Р•ІгЂмв†в:", result)
+print("–езультат:", result)
